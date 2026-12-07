@@ -5,9 +5,9 @@
     "index": "IB122",
     "year": 1,
     "photoUrl": "https://raw.githubusercontent.com/edinhodzic1-sys/rmas-api/main/api/img/1.png"
-  },
+  }
   {
-    "id": 2
+    "id": 2,
     "name": "Emma Johnson",
     "index": "IB123",
     "year": 2,
